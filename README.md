@@ -9,6 +9,8 @@
   <a href="https://0sprechi.vercel.app"><img src="https://img.shields.io/badge/Try_0Sprechi-245de0?style=for-the-badge" alt="Try 0Sprechi"></a>
 </p>
 
+<p align="center">✉️ <code>suppler.ebbs.2s@icloud.com</code></p>
+
 I'm a final-year Computer Science student at the **University of Naples Federico II**. I like software that keeps working when things go wrong: servers under load, tests that try to break the backend, robots that slip on every turn.
 
 ### 🌘 Right now
