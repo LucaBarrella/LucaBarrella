@@ -5,7 +5,8 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/luca-barrella-bb9a32234/"><img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
   <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#115;&#117;&#112;&#112;&#108;&#101;&#114;&#46;&#101;&#98;&#98;&#115;&#46;&#50;&#115;&#64;&#105;&#99;&#108;&#111;&#117;&#100;&#46;&#99;&#111;&#109;"><img src="https://img.shields.io/badge/Email-34a06f?style=for-the-badge" alt="Email"></a>
-  <a href="https://road-to-unina.vercel.app"><img src="https://img.shields.io/badge/Play_RoadToUnina-0b1522?style=for-the-badge" alt="Play RoadToUnina"></a>
+  <a href="https://road-to-unina.vercel.app"><img src="https://img.shields.io/badge/Play_RoadToUnina-245de0?style=for-the-badge" alt="Play RoadToUnina"></a>
+  <a href="https://0sprechi.vercel.app"><img src="https://img.shields.io/badge/Try_0Sprechi-245de0?style=for-the-badge" alt="Try 0Sprechi"></a>
 </p>
 
 I'm a final-year Computer Science student at the **University of Naples Federico II**. I like software that keeps working when things go wrong: servers under load, tests that try to break the backend, robots that slip on every turn.
@@ -16,42 +17,48 @@ I'm a final-year Computer Science student at the **University of Naples Federico
 
 **Next:** a master's degree in Reliable Software Systems, to go deeper into distributed systems and formal methods.
 
-### 🚀 Things I've built
+### ⭐ Highlights
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>🕹️ <a href="https://github.com/LucaBarrella/RoadToUnina">RoadToUnina</a></h4>
-      <p>A Wikipedia speedrun: start from a random page and reach Federico II using only links. The server checks every click, so you can't cheat.</p>
-      <p><b><a href="https://road-to-unina.vercel.app">Play it live →</a></b></p>
-      <sub>TypeScript · React · Express · PostgreSQL · Vitest · Playwright</sub>
+      <a href="https://0sprechi.vercel.app"><img src="assets/0sprechi.svg" width="100%" alt="0Sprechi: foods with a ring that runs down as their expiry date approaches"></a>
+      <p>A web app against food waste. The family shares one fridge in real time, scans barcodes and expiry dates, gets recipes for what is about to expire, and sees nearby supermarket deals.</p>
+      <p><b><a href="https://0sprechi.vercel.app">Try it live →</a></b></p>
+      <sub>Next.js · React · TypeScript · libSQL · vision AI · Vitest · Playwright</sub>
     </td>
     <td width="50%" valign="top">
-      <h4>🏠 DietiEstates25</h4>
-      <p>A real estate app built by a team of three: mobile <a href="https://github.com/LucaBarrella/INGSW-Project">client</a> and <a href="https://github.com/TheFabbest/DietiEstates25-backend">backend</a>. I worked on property search, visit booking, permissions and much of the app's interface.</p>
-      <sub>Java 21 · Spring Boot · TypeScript · React Native</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🧱 <a href="https://github.com/LucaBarrella/LASD-2023-2024">Data structures from scratch</a></h4>
-      <p>Lists, stacks, queues, binary search trees and hash tables, written in C++ without the standard containers.</p>
-      <sub>C++ · templates · iterators</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🧹 <a href="https://github.com/LucaBarrella/CleanMacZip">CleanMacZip</a></h4>
-      <p>A small macOS script that makes ZIP files without the hidden junk that annoys everyone on Windows and Linux.</p>
-      <sub>Bash · macOS</sub>
+      <img src="assets/can-guard.svg" width="100%" alt="CAN-Guard: a shield lets valid car network messages through and catches a forged one">
+      <p>An intrusion detector for cars, built with a teammate. An ESP32 reads the car's internal messages, spots forged ones and locks the starter, but never while the engine is running. Alerts reach live dashboards and Telegram. We test it on an emulated car.</p>
+      <p><b>University project</b> · private code</p>
+      <sub>C++ · FreeRTOS · Python · MQTT · Docker · Prometheus · Grafana</sub>
     </td>
   </tr>
 </table>
 
+### 🚀 More things I've built
+
+| | Project | What it does | Built with |
+|:-:|---|---|---|
+| 🕹️ | **[RoadToUnina](https://github.com/LucaBarrella/RoadToUnina)** · [play it live](https://road-to-unina.vercel.app) | A Wikipedia speedrun: reach Federico II using only links. The server checks every click, so you can't cheat. | TypeScript, React, Express, PostgreSQL |
+| 🏠 | **DietiEstates25** · [app](https://github.com/LucaBarrella/INGSW-Project) · [backend](https://github.com/TheFabbest/DietiEstates25-backend) | A real estate app by a team of three. I worked on property search, visit booking, permissions and much of the interface. | Java 21, Spring Boot, React Native |
+| 🛒 | **SpesaSmart** · private | Compares your shopping list across nearby supermarkets, and tells you if splitting it between two shops is worth the trip. | Next.js, Capacitor, libSQL, OpenStreetMap |
+| 📀 | **DVD rental server** · private | A multithreaded server with its own binary protocol, a thread pool and database transactions. Team project. | C, POSIX threads, PostgreSQL |
+| 🐉 | **DnD PI** · private | A desktop role-playing game where you dodge attacks with the right timing. Save files are encrypted. | Rust, Tauri, JavaScript |
+| 🧱 | **[Data structures from scratch](https://github.com/LucaBarrella/LASD-2023-2024)** | Lists, stacks, queues, binary search trees and hash tables, without the standard containers. | C++ |
+| 💬 | **[Unina Social Group](https://github.com/LucaBarrella/Unina-Social-Group)** | A desktop social network for university groups, with posts, comments and likes. Team project. | Java, JavaFX |
+| 🧼 | **[Gilded Rose](https://github.com/LucaBarrella/GildedRose-Refactoring-Kata-Java)** | A classic refactoring exercise: tangled code turned into small, separate classes. | Java |
+| 🧹 | **[CleanMacZip](https://github.com/LucaBarrella/CleanMacZip)** | Makes ZIP files on macOS without the hidden junk that annoys everyone on Windows and Linux. | Bash |
+
 ### 🧰 Tools I use
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,java,ts,bash,unity,pytorch&theme=dark" alt="Python, C++, C, Java, TypeScript, Bash, Unity, PyTorch"><br>
-  <img src="https://skillicons.dev/icons?i=react,spring,express,prisma,postgres,docker,githubactions,linux&theme=dark" alt="React, Spring, Express, Prisma, PostgreSQL, Docker, GitHub Actions, Linux">
-</p>
+| | |
+|---|---|
+| **Languages** | <img src="https://skillicons.dev/icons?i=python,ts,java,cpp,c,rust,bash&theme=dark" alt="Python, TypeScript, Java, C++, C, Rust, Bash"> |
+| **Web and mobile** | <img src="https://skillicons.dev/icons?i=nextjs,react,express,spring,tailwind,vite&theme=dark" alt="Next.js, React, Express, Spring, Tailwind, Vite"> |
+| **Data and infrastructure** | <img src="https://skillicons.dev/icons?i=postgres,prisma,docker,githubactions,prometheus,grafana,linux&theme=dark" alt="PostgreSQL, Prisma, Docker, GitHub Actions, Prometheus, Grafana, Linux"> |
+| **AI, robots and simulation** | <img src="https://skillicons.dev/icons?i=pytorch,unity,arduino&theme=dark" alt="PyTorch, Unity, Arduino"> |
+| **Testing** | Vitest · Playwright · JUnit · pytest · SonarQube |
 
 ---
 
