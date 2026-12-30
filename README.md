@@ -41,7 +41,7 @@ I'm a final-year Computer Science student at the **University of Naples Federico
 | | Project | What it does | Built with |
 |:-:|---|---|---|
 | 🕹️ | **[RoadToUnina](https://github.com/LucaBarrella/RoadToUnina)** · [play it live](https://road-to-unina.vercel.app) | A Wikipedia speedrun: reach Federico II using only links. The server checks every click, so you can't cheat. | TypeScript, React, Express, PostgreSQL |
-| 🏠 | **DietiEstates25** · [app](https://github.com/LucaBarrella/INGSW-Project) · [backend](https://github.com/TheFabbest/DietiEstates25-backend) | A real estate app by a team of three. I worked on property search, visit booking, permissions and much of the interface. | Java 21, Spring Boot, React Native |
+| 🏠 | **DietiEstates25** · [app code](https://github.com/LucaBarrella/INGSW-Project) | A real estate app by a team of three. I worked on property search, visit booking, permissions and much of the interface. | Java 21, Spring Boot, React Native |
 | 🛒 | **SpesaSmart** · private | Compares your shopping list across nearby supermarkets, and tells you if splitting it between two shops is worth the trip. | Next.js, Capacitor, libSQL, OpenStreetMap |
 | 📀 | **DVD rental server** · private | A multithreaded server with its own binary protocol, a thread pool and database transactions. Team project. | C, POSIX threads, PostgreSQL |
 | 🐉 | **DnD PI** · private | A desktop role-playing game where you dodge attacks with the right timing. Save files are encrypted. | Rust, Tauri, JavaScript |
